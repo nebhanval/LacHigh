@@ -89,7 +89,7 @@ I'm not a formal AI engineer — just someone genuinely curious about computers 
 
 Every benchmark, Triton kernel check, and language model run in this repo was actually executed and verified on real GPU hardware. If **LacHigh** sparked an idea, saved you VRAM, or you just want to encourage more independent experiments like this, you can support my work here:
 
-- **Get the `LacHigh` Research & Benchmark Pack (Pay What You Want on Polar):** Includes the reproducible Colab benchmark suite, pre-trained 30.9M WikiText-103 checkpoint, high-res charts, and the technical note -> **[Support on Polar](https://polar.sh/YOUR_POLAR_LINK)**
+- **Get the `LacHigh` Research & Benchmark Pack (Pay What You Want on Polar):** Includes the reproducible Colab benchmark suite, pre-trained 30.9M WikiText-103 checkpoint, high-res charts, and the technical note -> **[Support on Polar](https://buy.polar.sh/polar_cl_Rjz68XcEA1CtX4MeCvCsHmH1OFPiMaVjiOSOG2Ip3um)**
 
 ---
 
