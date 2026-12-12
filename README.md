@@ -4,7 +4,7 @@
 
 > *Instead of taping an ever-growing KV cache onto frozen weights, LacHigh dynamically **highlights** its own internal weights in O(1) constant memory — using Top-K sparse addressing, unsupervised surprise gating, multi-timescale decay, and custom Reversible Triton GPU kernels.*
 
-- **Pre-trained Grafted Model (`LacHigh-Qwen-0.5B`):** [Hugging Face Hub](https://huggingface.co/YOUR_HF_NAME/LacHigh-Qwen-0.5B)
+- **Pre-trained Grafted Model (`LacHigh-Qwen-0.5B`):** [Hugging Face Hub]([https://huggingface.co/nebhanval/LacHigh-Qwen-0.5B])
 
 ---
 
@@ -85,16 +85,14 @@ logits, gate_loss = model(x)
 ```
 
 ---
-
-## About & Support
+## About
 
 I'm not a formal AI engineer — just someone genuinely curious about computers and AI (also creator of **LacLog**). **LacHigh** started from a simple first-principles idea (*"what if a model highlighted its own internal weights instead of keeping an external KV cache?"*), which I prototyped, coded, and stress-tested side-by-side with AI on a single Google Colab GPU.
 
-If **LacHigh** sparked an idea or you want to support scaling it to **3B–8B+ parameters**:
-- **Get the `LacHigh` Research & Benchmark Pack (Pay What You Want on Polar):** Includes the reproducible Colab benchmark suite, pre-trained weights, charts, and Technical Note -> **[Support on Polar](https://polar.sh/YOUR_POLAR_LINK)**
+Every benchmark, Triton kernel check, and grafted Qwen2.5 run in this repo was executed and verified on real GPU hardware.
 
 ---
 
 ## License
 
-**LacHigh Non-Commercial License** — Copyright (c) 2026 `nebhanval`. Free for personal and non-commercial research use only; commercial licensing available. See [`LICENSE`](LICENSE) for details.
+**LacHigh Non-Commercial License** — Copyright (c) 2026 `nebhanval`. Free for personal and non-commercial research use only; commercial licensing available upon request. See [`LICENSE`](LICENSE) for details.
