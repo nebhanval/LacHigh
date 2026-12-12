@@ -4,7 +4,7 @@
 
 > *Instead of taping an ever-growing KV cache onto frozen weights, LacHigh dynamically **highlights** its own internal weights in O(1) constant memory — using Top-K sparse addressing, unsupervised surprise gating, multi-timescale decay, and custom Reversible Triton GPU kernels.*
 
-- **Pre-trained Grafted Model (`LacHigh-Qwen-0.5B`):** [Hugging Face Hub]([https://huggingface.co/nebhanval/LacHigh-Qwen-0.5B])
+- **Pre-trained Grafted Model (`LacHigh-Qwen-0.5B`):** [Hugging Face Hub](https://huggingface.co/nebhanval/LacHigh-Qwen-0.5B)
 
 ---
 
